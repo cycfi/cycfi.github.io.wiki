@@ -1,0 +1,3 @@
+In the beginning each project had its own documentation built on Jekyll from its own `docs` directory. This is OK to keep each project self contained for a simple documentation. But when projects starts to grow and the documentation of each project shares the same structure and tools, it turns easier having all in a central place, so each project simply becomes a directory in the same tree.
+This wiki aims to explain the solutions used around Jekyll, which is the website generator created and used on GitHub.
+As stated in the README, we currently use some other tools to achieve the expected result.
