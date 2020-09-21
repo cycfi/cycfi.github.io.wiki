@@ -1,5 +1,3 @@
-## TODO / Notes
-
 Need to decide the structure, if to follow the original or simplify it (E.g. removing directories / .hpp pages)
 
 Python script:
